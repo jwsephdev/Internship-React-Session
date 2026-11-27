@@ -118,3 +118,14 @@ in the carts page, make it similar to the cards display, and be able do be remov
 ```
 create me in read me all prompts that we used for this app
 ```
+
+
+
+
+# A short explanation of how AI assisted throughout the implementation
+
+AI helped by being the middleman between the idea and the actualy creation, it helped by doing all the heavy work of coding the logic and the design ideas.
+
+# Examples of manual improvements, corrections, or refactoring performed after reviewing AI-generated code.
+
+I couldve implemented my own researched photos for each plant instead of just using emojis.
