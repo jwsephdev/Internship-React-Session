@@ -1,16 +1,5 @@
 # Plant Catalog App
 
-A React + TypeScript + Vite plant catalog with live search and a client-side cart.
-
-## Run locally
-
-```sh
-pnpm install
-pnpm dev
-```
-
-Build and lint with `pnpm build` and `pnpm lint`.
-
 ## Prompts used
 
 The prompts and feedback used to build the app, in order:
@@ -122,10 +111,13 @@ create me in read me all prompts that we used for this app
 
 
 
-# A short explanation of how AI assisted throughout the implementation
+## A short explanation of how AI assisted throughout the implementation
 
 AI helped by being the middleman between the idea and the actualy creation, it helped by doing all the heavy work of coding the logic and the design ideas.
 
-# Examples of manual improvements, corrections, or refactoring performed after reviewing AI-generated code.
+<br>
+
+
+## Examples of manual improvements, corrections, or refactoring performed after reviewing AI-generated code.
 
 I couldve implemented my own researched photos for each plant instead of just using emojis.
